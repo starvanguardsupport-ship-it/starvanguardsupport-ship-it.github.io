@@ -24,5 +24,43 @@
    "type": "image/png",
    "purpose": "maskable"
   }
+ ],
+ "id": "/",
+ "description": "Star Vanguard - a space shooter. Pilot your rocket, blast enemy waves, defeat bosses and collect coins.",
+ "categories": [
+  "games"
+ ],
+ "lang": "en",
+ "dir": "ltr",
+ "prefer_related_applications": false,
+ "screenshots": [
+  {
+   "src": "screenshots/home.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Home screen"
+  },
+  {
+   "src": "screenshots/gameplay.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Gameplay"
+  },
+  {
+   "src": "screenshots/store.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Coin store"
+  },
+  {
+   "src": "screenshots/hangar.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Hangar and skins"
+  }
  ]
 }
